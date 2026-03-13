@@ -1,0 +1,27 @@
+ /* Style CSS for structural tags */ 
+ header {
+    text-decoration: none;
+    color: red; 
+    font-size:20px;
+    text-align: center;
+    background-color: lightblue;
+    padding: 10px; 
+  } 
+  h1 {
+    color: blue;
+    text-align: center;
+    font-size: 20px; 
+ 
+ h2 {    
+         
+        color: green;
+        text-align: center;
+        font-size: 18px; 
+    }     
+    p   {
+        color: black;
+        font-size: 16px;
+        text-align: justify;
+    
+    }
+  }
